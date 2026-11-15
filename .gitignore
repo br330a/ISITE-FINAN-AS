@@ -1,13 +1,22 @@
-# Environment variables
+# Variáveis de ambiente e segredos
 .env
-backend/.env
+.env.*
+!.env.example
 
-# Dependencies
+# Dependências
 node_modules/
+
+# Requisições locais de teste
+backend/*.http
+
+# Arquivos gerados
+dist/
+.vercel/
+coverage/
 
 # Logs
 *.log
 
-# OS files
+# Sistema operacional
 .DS_Store
 Thumbs.db
