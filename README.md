@@ -1,93 +1,114 @@
-# 💰 ISITE Finanças
+# ISITE Finanças — Sistema de Gestão Financeira
 
-Sistema web de controle financeiro desenvolvido para gerenciamento de receitas, despesas e metas financeiras.
+Aplicação web de controle financeiro pessoal, desenvolvida para centralizar o gerenciamento de receitas, despesas, transações e metas financeiras.
 
-## 🚀 Acesse o projeto
+## Sobre o projeto
 
-🔗 [ISITE-FINANCAS](https://isite-finan-as.vercel.app/)
+O ISITE Finanças tem como objetivo facilitar a organização financeira pessoal por meio de uma interface intuitiva, indicadores visuais e ferramentas de planejamento financeiro.
 
----
+O projeto aplica conceitos de engenharia de software, desenvolvimento full stack, persistência de dados, autenticação, regras de negócio e experiência do usuário.
 
-## 📸 Imagens
+## Demonstração
 
-<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/dc52e2bf-6a83-4438-bf4a-742e909afc0a" />
+[Acessar ISITE Finanças](https://isite-finan-as.vercel.app/)
 
-<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/9307dc20-904a-429c-80b0-7d27d63a3640" />
+## Interface da aplicação
 
-<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/e4accfd8-8e20-4249-9685-927a0afd8b67" />
+<img width="1917" height="907" alt="Interface do ISITE Finanças" src="https://github.com/user-attachments/assets/dc52e2bf-6a83-4438-bf4a-742e909afc0a" />
 
-<img width="1900" height="912" alt="image" src="https://github.com/user-attachments/assets/1ecbdb2d-6bef-4ce4-b1fc-75f83b982ae6" />
+<img width="1917" height="911" alt="Interface de gerenciamento financeiro" src="https://github.com/user-attachments/assets/9307dc20-904a-429c-80b0-7d27d63a3640" />
 
-<img width="1902" height="747" alt="image" src="https://github.com/user-attachments/assets/c33087ef-f905-46f9-98c4-d9d24f4749de" />
+<img width="1917" height="911" alt="Funcionalidades do ISITE Finanças" src="https://github.com/user-attachments/assets/e4accfd8-8e20-4249-9685-927a0afd8b67" />
 
+<img width="1900" height="912" alt="Interface de controle financeiro" src="https://github.com/user-attachments/assets/1ecbdb2d-6bef-4ce4-b1fc-75f83b982ae6" />
 
----
+<img width="1902" height="747" alt="Recursos de gerenciamento financeiro" src="https://github.com/user-attachments/assets/c33087ef-f905-46f9-98c4-d9d24f4749de" />
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-- Cadastro de usuários
-- Login com autenticação JWT
-- Dashboard financeiro
-- Controle de receitas
-- Controle de despesas
-- Histórico de transações
-- Filtros por categoria
-- Busca por descrição
-- Gráficos interativos
-- Exportação em PDF
-- Metas financeiras
-- Aporte em metas
-- Resgate de metas
-- Exclusão automática de metas
-- Toasts de feedback
-- Interface responsiva
+### Autenticação
 
----
+- Cadastro de usuários.
+- Login com autenticação JWT.
+- Criptografia de senhas com bcrypt.
 
-## 🛠 Tecnologias
+### Gestão financeira
 
-### Front-end
+- Dashboard financeiro.
+- Cadastro e controle de receitas e despesas.
+- Histórico de transações.
+- Filtros por categoria.
+- Busca por descrição.
+- Gráficos interativos.
+- Exportação de informações em PDF.
 
-- HTML5
-- CSS3
-- JavaScript
+### Metas financeiras
 
-### Back-end
+- Gerenciamento de metas financeiras.
+- Registro de aportes.
+- Resgate de valores.
+- Exclusão automática de metas conforme as regras do sistema.
 
-- Node.js
-- Express
+### Experiência do usuário
 
-### Banco de dados
+- Interface responsiva.
+- Notificações de feedback (toasts).
+- Visualização de indicadores financeiros.
+- Organização centralizada das informações.
 
-- PostgreSQL
-- Supabase
+## Tecnologias utilizadas
 
-### Deploy
+| Categoria | Tecnologias |
+| --- | --- |
+| Front-end | HTML5, CSS3, JavaScript |
+| Back-end | Node.js, Express |
+| Banco de dados | PostgreSQL, Supabase |
+| Autenticação | JWT, bcrypt |
+| Visualização de dados | Chart.js |
+| Exportação de documentos | jsPDF, html2canvas |
+| Comunicação com banco de dados | pg |
+| Hospedagem | Vercel, Render |
+| Versionamento | Git, GitHub |
 
-- Vercel
-- Render
+## Estrutura do projeto
 
----
+    frontend/
+    backend/
 
-## 📊 Bibliotecas
+A aplicação possui separação entre as camadas de apresentação e processamento das regras de negócio, com persistência de dados em PostgreSQL.
 
-- Chart.js
-- jsPDF
-- html2canvas
-- bcrypt
-- jsonwebtoken
-- pg
+## Minhas contribuições
 
----
+- Definição de requisitos e funcionalidades.
+- Planejamento das regras de negócio financeiras.
+- Desenvolvimento e organização das interfaces.
+- Aplicação de conceitos de UI/UX e design responsivo.
+- Validação de funcionalidades e identificação de falhas.
+- Integração entre interface, API e banco de dados.
+- Versionamento e publicação da aplicação.
 
-## 📂 Estrutura
+## Objetivos de aprendizagem
 
-frontend/
+- Engenharia de requisitos.
+- Desenvolvimento de aplicações web full stack.
+- Integração com APIs REST.
+- Bancos de dados relacionais.
+- Autenticação e segurança de aplicações.
+- Modelagem de regras de negócio.
+- Visualização de dados.
+- Experiência do usuário.
+- Hospedagem e publicação de aplicações web.
 
-backend/
+## Privacidade e segurança
 
----
+O projeto utiliza autenticação de usuários e criptografia de senhas.
 
-## 👨‍💻 Autor
+Credenciais, tokens e configurações sensíveis não devem ser compartilhados publicamente.
 
-Bruno Minitti
+## Autor
+
+**Bruno Gonçalves Minitti**
+
+Estudante de Engenharia de Software na FIAP.
+
+[LinkedIn](https://www.linkedin.com/in/bruno-goncalves-minitti/) | [Portfólio](https://portifolio-bruno.brunogoncalvesminitti.workers.dev/)
